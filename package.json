@@ -1,0 +1,5 @@
+{
+  "name": "kupen",
+  "version": "0.1.0",
+  "description": "kupen: compact env utility for bool coerce (typescript)"
+}
