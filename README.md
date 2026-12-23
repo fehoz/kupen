@@ -1,8 +1,8 @@
 # kupen
 
-kupen checks environment files for bool coerce problems and prints a short, stable report you can diff in CI.
+The kupen CLI is a dotenv validator for true/false type conversion mistakes, with concise deterministic output suited to build pipelines.
 
-kupen: compact env utility for bool coerce (typescript)
+kupen: a .env true/false casting validator (TS)
 
 ## Docs
 
